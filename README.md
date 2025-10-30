@@ -1,4 +1,3 @@
-Here’s a clean, minimal, and **README-style rewrite** of your *DSPM Group Project (Team 3)* summary, with the new content (“agentic AI / ML-LLM pipeline with churn prediction, segmentation, and sentiment modeling”) integrated naturally:
 
 ---
 
